@@ -1,0 +1,415 @@
+[
+  {
+    "gold": [
+      "Section 395",
+      "Section 397"
+    ],
+    "predictions": [
+      {
+        "section": "Section 149",
+        "probability": 0.6779273748397827,
+        "correct": false,
+        "best_sentence_index": 52,
+        "driving_terms": [
+          "weapons",
+          "armed",
+          "armed with",
+          "appellants",
+          "with deadly",
+          "deadly"
+        ]
+      },
+      {
+        "section": "Section 307",
+        "probability": 0.6569143533706665,
+        "correct": false,
+        "best_sentence_index": 10,
+        "driving_terms": [
+          "fired",
+          "injuries",
+          "sustained",
+          "gun",
+          "also fired",
+          "fired from"
+        ]
+      },
+      {
+        "section": "Section 148",
+        "probability": 0.623771071434021,
+        "correct": false,
+        "best_sentence_index": 52,
+        "driving_terms": [
+          "weapons",
+          "armed with",
+          "armed",
+          "with deadly",
+          "deadly weapons",
+          "deadly"
+        ]
+      }
+    ]
+  },
+  {
+    "gold": [
+      "Section 147",
+      "Section 148",
+      "Section 149",
+      "Section 302",
+      "Section 304",
+      "Section 307"
+    ],
+    "predictions": [
+      {
+        "section": "Section 302",
+        "probability": 0.8610851764678955,
+        "correct": true,
+        "best_sentence_index": 95,
+        "driving_terms": [
+          "deceased",
+          "the deceased",
+          "body",
+          "body of",
+          "found the",
+          "the body"
+        ]
+      },
+      {
+        "section": "Section 34",
+        "probability": 0.6109540462493896,
+        "correct": false,
+        "best_sentence_index": 60,
+        "driving_terms": [
+          "the appellants",
+          "appellants",
+          "and are",
+          "are the",
+          "of them",
+          "them"
+        ]
+      },
+      {
+        "section": "Section 304",
+        "probability": 0.5278639197349548,
+        "correct": true,
+        "best_sentence_index": 146,
+        "driving_terms": [
+          "deceased",
+          "the deceased",
+          "death",
+          "to section",
+          "post mortem",
+          "mortem"
+        ]
+      }
+    ]
+  },
+  {
+    "gold": [
+      "Section 494"
+    ],
+    "predictions": [
+      {
+        "section": "Section 494",
+        "probability": 0.5264289975166321,
+        "correct": true,
+        "best_sentence_index": 4,
+        "driving_terms": [
+          "marriage",
+          "second marriage",
+          "first marriage",
+          "contracted",
+          "valid",
+          "second"
+        ]
+      },
+      {
+        "section": "Section 420",
+        "probability": 0.10702893882989883,
+        "correct": false,
+        "best_sentence_index": 3,
+        "driving_terms": [
+          "company",
+          "appeared",
+          "have fallen",
+          "to have"
+        ]
+      },
+      {
+        "section": "Section 109",
+        "probability": 0.06913489103317261,
+        "correct": false,
+        "best_sentence_index": 4,
+        "driving_terms": [
+          "second marriage",
+          "marriage",
+          "first marriage",
+          "second",
+          "known",
+          "known as"
+        ]
+      }
+    ]
+  },
+  {
+    "gold": [
+      "Section 406",
+      "Section 419",
+      "Section 420",
+      "Section 465",
+      "Section 467",
+      "Section 468",
+      "Section 471"
+    ],
+    "predictions": [
+      {
+        "section": "Section 506",
+        "probability": 0.6062134504318237,
+        "correct": false,
+        "best_sentence_index": 2,
+        "driving_terms": [
+          "2020 under",
+          "2020 registered",
+          "dated 20",
+          "crime no",
+          "08 2020",
+          "2020"
+        ]
+      },
+      {
+        "section": "Section 323",
+        "probability": 0.31964343786239624,
+        "correct": false,
+        "best_sentence_index": 8,
+        "driving_terms": [
+          "petitioners have",
+          "that petitioners",
+          "fir as",
+          "ghaziabad",
+          "no as",
+          "perusal"
+        ]
+      },
+      {
+        "section": "Section 307",
+        "probability": 0.2554251551628113,
+        "correct": false,
+        "best_sentence_index": 2,
+        "driving_terms": [
+          "report dated",
+          "as case",
+          "and section",
+          "of 2020",
+          "seeks quashing",
+          "2020 under"
+        ]
+      }
+    ]
+  },
+  {
+    "gold": [
+      "Section 147",
+      "Section 148",
+      "Section 149",
+      "Section 300",
+      "Section 302",
+      "Section 304"
+    ],
+    "predictions": [
+      {
+        "section": "Section 302",
+        "probability": 0.5028743743896484,
+        "correct": true,
+        "best_sentence_index": 14,
+        "driving_terms": [
+          "succumbed",
+          "succumbed to",
+          "blow",
+          "chest",
+          "chest of",
+          "the chest"
+        ]
+      },
+      {
+        "section": "Section 307",
+        "probability": 0.31417274475097656,
+        "correct": false,
+        "best_sentence_index": 16,
+        "driving_terms": [
+          "injuries",
+          "the injuries",
+          "intention",
+          "inflicted",
+          "the intention",
+          "caused"
+        ]
+      },
+      {
+        "section": "Section 34",
+        "probability": 0.23165936768054962,
+        "correct": false,
+        "best_sentence_index": 13,
+        "driving_terms": [
+          "two accused",
+          "accused persons",
+          "the two",
+          "caught",
+          "rescue",
+          "persons"
+        ]
+      }
+    ]
+  },
+  {
+    "gold": [
+      "Section 420",
+      "Section 465",
+      "Section 468",
+      "Section 471"
+    ],
+    "predictions": [
+      {
+        "section": "Section 471",
+        "probability": 0.24988338351249695,
+        "correct": true,
+        "best_sentence_index": 60,
+        "driving_terms": [
+          "forged",
+          "forgery",
+          "forged document",
+          "forgery of",
+          "document",
+          "be forged"
+        ]
+      },
+      {
+        "section": "Section 420",
+        "probability": 0.17452774941921234,
+        "correct": true,
+        "best_sentence_index": 60,
+        "driving_terms": [
+          "forged",
+          "forgery",
+          "document",
+          "forgery of",
+          "be forged",
+          "he"
+        ]
+      },
+      {
+        "section": "Section 467",
+        "probability": 0.14657002687454224,
+        "correct": false,
+        "best_sentence_index": 60,
+        "driving_terms": [
+          "forged",
+          "forgery",
+          "forgery of",
+          "forged document",
+          "be forged",
+          "document"
+        ]
+      }
+    ]
+  },
+  {
+    "gold": [
+      "Section 304B",
+      "Section 323",
+      "Section 376",
+      "Section 376(2)"
+    ],
+    "predictions": [
+      {
+        "section": "Section 376",
+        "probability": 0.31814995408058167,
+        "correct": true,
+        "best_sentence_index": 7,
+        "driving_terms": [
+          "rape",
+          "after its",
+          "charge",
+          "its conclusion",
+          "submitted on",
+          "legal"
+        ]
+      },
+      {
+        "section": "Section 302",
+        "probability": 0.10528649389743805,
+        "correct": false,
+        "best_sentence_index": 4,
+        "driving_terms": [
+          "imprisonment life",
+          "life",
+          "imprisonment",
+          "life and",
+          "charge under",
+          "of payment"
+        ]
+      },
+      {
+        "section": "Section 307",
+        "probability": 0.09179385006427765,
+        "correct": false,
+        "best_sentence_index": 17,
+        "driving_terms": [
+          "disposed off",
+          "off",
+          "appeal stands",
+          "stands disposed",
+          "sentence the",
+          "stands"
+        ]
+      }
+    ]
+  },
+  {
+    "gold": [
+      "Section 397"
+    ],
+    "predictions": [
+      {
+        "section": "Section 420",
+        "probability": 0.3320644497871399,
+        "correct": false,
+        "best_sentence_index": 3,
+        "driving_terms": [
+          "purchased",
+          "proprietor",
+          "price",
+          "proprietor of",
+          "enterprises",
+          "by paying"
+        ]
+      },
+      {
+        "section": "Section 120B",
+        "probability": 0.14162883162498474,
+        "correct": false,
+        "best_sentence_index": 10,
+        "driving_terms": [
+          "additional sessions",
+          "police custody",
+          "custody",
+          "1994",
+          "petition and",
+          "the impugned"
+        ]
+      },
+      {
+        "section": "Section 468",
+        "probability": 0.11641295999288559,
+        "correct": false,
+        "best_sentence_index": 16,
+        "driving_terms": [
+          "revision no",
+          "quashed",
+          "94",
+          "criminal revision",
+          "that of",
+          "1994"
+        ]
+      }
+    ]
+  }
+]

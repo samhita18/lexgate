@@ -1,0 +1,9 @@
+# IL-TUR data is gated and licensed CC BY-NC-SA 4.0: never commit it
+data/
+*.parquet
+# large model outputs; regenerate with run_all.sh
+artifacts/
+results/*.log
+__pycache__/
+.ipynb_checkpoints/
+.venv/

@@ -1,0 +1,151 @@
+{
+  "n_dev_a": 5090,
+  "n_dev_b": 5091,
+  "n_test": 13019,
+  "top1_accuracy_test": 0.6698671172901145,
+  "calibration_test": {
+    "raw": {
+      "ECE": 0.055917629762500816,
+      "Brier": 0.17956799268722534
+    },
+    "temperature(T=1.123)": {
+      "ECE": 0.0581887094039999,
+      "Brier": 0.17921431362628937
+    },
+    "isotonic": {
+      "ECE": 0.017678378990697043,
+      "Brier": 0.1757369339466095
+    }
+  },
+  "signal_auroc_test": {
+    "top1_confidence": 0.7768171119715578,
+    "margin_top1_top2": 0.6499595628487027,
+    "neg_entropy": 0.7488618397241747,
+    "statute_evidence": 0.7537947079702408,
+    "log_case_length": 0.6616762254361713,
+    "learned_estimator": 0.7883662579838495
+  },
+  "learned_estimator_weights": {
+    "top1_confidence": 0.832643311654241,
+    "margin_top1_top2": 0.048397399696723103,
+    "neg_entropy": -0.0696373870426677,
+    "statute_evidence": 0.43885622151790193,
+    "log_case_length": 0.22008639542764247
+  },
+  "dst": {
+    "discounts": [
+      0.570465484076601,
+      0.51354403755744
+    ],
+    "max_reachable_belief": 0.7910503736541838,
+    "v1_max_reachable_belief(alpha=0.25, 2 sources)": 0.4375,
+    "belief_auroc_test": 0.7831663610069435
+  },
+  "selective_prediction_test": {
+    "confidence": {
+      "AURC_test": 0.15901712172376803,
+      "alpha=0.05": {
+        "threshold": null,
+        "coverage": 0.0,
+        "error_on_accepted": null,
+        "guarantee_met": true
+      },
+      "alpha=0.1": {
+        "threshold": 0.8265318050420374,
+        "coverage": 0.28973039403948075,
+        "error_on_accepted": 0.08775185577942736,
+        "guarantee_met": true
+      },
+      "alpha=0.2": {
+        "threshold": 0.5076947292887178,
+        "coverage": 0.6472079268761042,
+        "error_on_accepted": 0.19297412769997627,
+        "guarantee_met": true
+      },
+      "alpha=0.3": {
+        "threshold": 0.2137207301506273,
+        "coverage": 0.9260311851908749,
+        "error_on_accepted": 0.29819177173191774,
+        "guarantee_met": true
+      }
+    },
+    "learned_estimator": {
+      "AURC_test": 0.15805798440279595,
+      "alpha=0.05": {
+        "threshold": null,
+        "coverage": 0.0,
+        "error_on_accepted": null,
+        "guarantee_met": true
+      },
+      "alpha=0.1": {
+        "threshold": 0.8598834894195448,
+        "coverage": 0.27590444734618635,
+        "error_on_accepted": 0.08769487750556793,
+        "guarantee_met": true
+      },
+      "alpha=0.2": {
+        "threshold": 0.5455217971795903,
+        "coverage": 0.6757047392272832,
+        "error_on_accepted": 0.19256564737978857,
+        "guarantee_met": true
+      },
+      "alpha=0.3": {
+        "threshold": 0.2745786595902855,
+        "coverage": 0.9367078884706966,
+        "error_on_accepted": 0.2996309963099631,
+        "guarantee_met": true
+      }
+    },
+    "dst_belief": {
+      "AURC_test": 0.16016742925981062,
+      "alpha=0.05": {
+        "threshold": null,
+        "coverage": 0.0,
+        "error_on_accepted": null,
+        "guarantee_met": true
+      },
+      "alpha=0.1": {
+        "threshold": null,
+        "coverage": 0.0,
+        "error_on_accepted": null,
+        "guarantee_met": true
+      },
+      "alpha=0.2": {
+        "threshold": 0.3441796533515259,
+        "coverage": 0.6522774406636455,
+        "error_on_accepted": 0.18758831841733395,
+        "guarantee_met": true
+      },
+      "alpha=0.3": {
+        "threshold": 0.13329473957069055,
+        "coverage": 0.9315615638681927,
+        "error_on_accepted": 0.29741094986807387,
+        "guarantee_met": true
+      }
+    }
+  },
+  "random_AURC_test": 0.3301328827098855,
+  "conformal_sets_test": {
+    "alpha=0.1": {
+      "threshold": 0.020000000000000018,
+      "test_miss_rate": 0.09929570180085968,
+      "avg_set_size": 23.569859436208617,
+      "median_set_size": 23.0,
+      "test_miss_rate_at_or_below_alpha": true
+    },
+    "alpha=0.2": {
+      "threshold": 0.04699999999999993,
+      "test_miss_rate": 0.20484437243720166,
+      "avg_set_size": 12.54051770489285,
+      "median_set_size": 12.0,
+      "test_miss_rate_at_or_below_alpha": false
+    },
+    "alpha=0.3": {
+      "threshold": 0.08850000000000002,
+      "test_miss_rate": 0.30733921336754355,
+      "avg_set_size": 7.7780935555726245,
+      "median_set_size": 7.0,
+      "test_miss_rate_at_or_below_alpha": false
+    }
+  }
+}
