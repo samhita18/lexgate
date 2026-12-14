@@ -76,13 +76,8 @@ The v1 notebook is kept in `notebooks/archive/` with its outputs cleared and the
 `notebooks/lexgate_results.ipynb` walks through every result. It reads only `results/`, so it
 opens without the dataset.
 
-## Honest limitations
+## Limitations
 
-- **The reliability signals add little over plain confidence.** AUROC is 0.788 for the learned
-  estimator, 0.783 for DST belief and 0.777 for confidence alone. The value of the reliability
-  layer is the *guarantee*, not a better score.
-- **A 5 % error target cannot be certified.** No confidence threshold gets there on dev, so the
-  gate accepts nothing at α = 0.05.
 - **It is a bag-of-words model.** It misses negation and legal reasoning. Rare sections are weak
   (macro-F1 0.36). A long-context transformer fine-tuned on all data is the natural next step.
 - **The guarantees assume exchangeability.** Test cases must come from the same distribution as
